@@ -1,2 +1,9 @@
 # Proof-of-me
-this is proof that it is the real tony (Shortmeat) or (Shortmeat2)
+-----BEGIN PGP MESSAGE-----
+
+jA0ECQMI9J7mL7juJRv+0pwB/fLR4S34hGQ56YpsgbFE9s6Lomp3+6Hinzu7Owcu
+f+sFl5hnIgD5A+JdvHO0mNh54Vv+Z5y3gWTA1igBut6zCQnsqSyAPqkOihARmw5s
+EpXsIsrMbOMBipdE9ZdO1B31kVR0392vXLu97V1XyrdvebvPUNiU5+Rh2B2Kk/eb
+GCyE6DI7ax6xBXkb9OIrnjB4scvG0Sm6t/E3KXc=
+=11UY
+-----END PGP MESSAGE-----
